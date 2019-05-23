@@ -1,6 +1,6 @@
 Welcome to the DoEOceanKiteProject wiki!
 The wiki is organized by pages. Use the sidebar to navigate to the page of interest.  
-The purpose of this wiki is to both share knowledge and to establish standard operating procedures. 
+The purpose of this wiki is to both share knowledge and to establish standard operating procedures. Everyone should feel free to add to and edit the wiki pages at will. 
 
 # Wiki Pages
 The following wiki pages are available.  
@@ -11,4 +11,7 @@ The [Running the Software](https://github.com/NCSUCORE/DoEOceanKiteProject/wiki/
 The [Folders](https://github.com/NCSUCORE/DoEOceanKiteProject/wiki/Folders) page describes the general organization of the folders including what types of files and subfolders that are contained in the folder.
 
 ## [Team Covenants](https://github.com/NCSUCORE/DoEOceanKiteProject/wiki/Team-Covenants)
-The [Team Covenants](https://github.com/NCSUCORE/DoEOceanKiteProject/wiki/Team-Covenants) page defines the mutually-agreed-upon rules of conduct for our team.
+The [Team Covenants](https://github.com/NCSUCORE/DoEOceanKiteProject/wiki/Team-Covenants) page defines the mutually-agreed-upon rules of conduct for our team.  
+
+## [Wiki Page Template](https://github.com/NCSUCORE/DoEOceanKiteProject/wiki/Wiki-Page-Template)
+The [Team Covenants](https://github.com/NCSUCORE/DoEOceanKiteProject/wiki/Team-Covenants) page describes the general format that each wiki page should take. Use this format as a guide for adding pages.
