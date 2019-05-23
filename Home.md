@@ -7,11 +7,11 @@ The following wiki pages are available.
 ## [Running the Software](https://github.com/NCSUCORE/DoEOceanKiteProject/wiki/Running-the-Software)
 The [Running the Software](https://github.com/NCSUCORE/DoEOceanKiteProject/wiki/Running-the-Software) page describes how to run an ocean kite simulation using this software.
 
+## [Team Covenants](https://github.com/NCSUCORE/DoEOceanKiteProject/wiki/Team-Covenants)
+The [Team Covenants](https://github.com/NCSUCORE/DoEOceanKiteProject/wiki/Team-Covenants) page defines the mutually-agreed-upon rules of conduct for our team. 
+
 ## [Folders](https://github.com/NCSUCORE/DoEOceanKiteProject/wiki/Folders)  
 The [Folders](https://github.com/NCSUCORE/DoEOceanKiteProject/wiki/Folders) page describes the general organization of the folders including what types of files and subfolders that are contained in the folder.
-
-## [Team Covenants](https://github.com/NCSUCORE/DoEOceanKiteProject/wiki/Team-Covenants)
-The [Team Covenants](https://github.com/NCSUCORE/DoEOceanKiteProject/wiki/Team-Covenants) page defines the mutually-agreed-upon rules of conduct for our team.  
 
 ## [Wiki Page Template](https://github.com/NCSUCORE/DoEOceanKiteProject/wiki/Wiki-Page-Template)
 The [Team Covenants](https://github.com/NCSUCORE/DoEOceanKiteProject/wiki/Team-Covenants) page describes the general format that each wiki page should take. Use this format as a guide for adding pages.
