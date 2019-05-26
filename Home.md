@@ -1,5 +1,5 @@
 Welcome to the DoEOceanKiteProject wiki!
-The wiki is organized by pages. Use the sidebar to navigate to the page of interest.  
+The wiki is organized by pages. Use the sidebar to navigate to the page of interest or click on one of the links below.  
 The purpose of this wiki is to both share knowledge and to establish standard operating procedures. Everyone should feel free to add to and edit the wiki pages at will. 
 
 # Wiki Pages
