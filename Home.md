@@ -10,7 +10,7 @@ The [Running the Software](https://github.com/NCSUCORE/DoEOceanKiteProject/wiki/
 ## [Team Covenants](https://github.com/NCSUCORE/DoEOceanKiteProject/wiki/Team-Covenants)
 The [Team Covenants](https://github.com/NCSUCORE/DoEOceanKiteProject/wiki/Team-Covenants) page defines the mutually-agreed-upon rules of conduct for our team. 
 
-## [Style Guide]{https://github.com/NCSUCORE/DoEOceanKiteProject/wiki/Style-Guide)
+## [Style Guide](https://github.com/NCSUCORE/DoEOceanKiteProject/wiki/Style-Guide)
 The [Style Guide]{https://github.com/NCSUCORE/DoEOceanKiteProject/wiki/Style-Guide) page describes the conventions for writing code that are being used by the team. 
 
 ## [Folders](https://github.com/NCSUCORE/DoEOceanKiteProject/wiki/Folders)  
