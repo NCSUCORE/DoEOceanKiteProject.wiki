@@ -1,9 +1,8 @@
 The purpose of this document is to describe the conventions for writing kite project code.
-# At a Glance
-## Organization
+# Organization
 For guidelines on where files and folders should be located in the file tree please see the [Folders](https://github.com/NCSUCORE/DoEOceanKiteProject/wiki/Folders) page.
 
-## File Naming Conventions
+# File Naming Conventions
 File names should be descriptive and should include one of the following suffixes as appropriate.
 * [_ul](#_ul)     = "unit library"        | `descriptiveName_ul.slx`
 * [_cl](#_cl)     = "composition library" | `descriptiveName_cl.slx`
@@ -13,7 +12,7 @@ File names should be descriptive and should include one of the following suffixe
 * [_ts](#_ts)     = "test script"         | `descriptiveName_ts.slx`
 * [_prrn](#_prrn) = "pre-run"             | `descriptiveName_prrn.slx`
 
-## Variable Naming Conventions
+# Variable Naming Conventions
 Variable names should generally be of the form `prefix_descriptiveName_units.extnsion`.  
 The `prefix` should relate to where in the model the variable is used. For example, `ctrl_x` is a variable called `x` that is used in the controller and `plnt_x` is a variable called `x` that is used in the plant. There are no hard rules for abbreviation, but effort should be may to continue conventions already present in the code (e.g. ctrl = "controller" and plnt = "plant").  
 The descriptiveName should, within reason, enable identification of the referent property that is being represented by the variable. Use camel case to separate words in the descriptive name.
@@ -23,7 +22,7 @@ Whenever possible, include the SI units as a suffix if they are explicitly or im
 | --- | --- | --- |  
 | omegaX | theXComponentOfTheAngularVelocityOfTheVehicleBodyFrameWithRespectToTheInertialFrame | xAngVelOB_perS |  
 
-## Suffixes
+# Filename Suffixes
 ### _ul
 the smallest bit of stand-alone code, saved as a simulink library.  You should be able to take this and drop it into a stand-alone model to test it.
 ### _cl
