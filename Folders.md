@@ -1,22 +1,22 @@
 This page describes the organization of folders and what types of subfolders and files should be in the folders.  
 _This page is currently under construction._
 
-### [Compositions](https://github.com/NCSUCORE/DoEOceanKiteProject/wiki/vehicleDesign)
+### [Compositions](https://github.com/NCSUCORE/DoEOceanKiteProject/wiki/Compositions)
 This folder contains compositions.
 
-### [Functions](https://github.com/NCSUCORE/DoEOceanKiteProject/wiki/vehicleDesign)
+### [Functions](https://github.com/NCSUCORE/DoEOceanKiteProject/wiki/Functions)
 This folder contains functions.
 
-### [Scritps](https://github.com/NCSUCORE/DoEOceanKiteProject/wiki/vehicleDesign)
+### [Scripts](https://github.com/NCSUCORE/DoEOceanKiteProject/wiki/Scripts)
 This folder contains scripts.
 
-### [Sim Parameters](https://github.com/NCSUCORE/DoEOceanKiteProject/wiki/vehicleDesign)
+### [Sim Parameters](https://github.com/NCSUCORE/DoEOceanKiteProject/wiki/SimParameters)
 This folder contains simulation parameters.
 
-### [Test Scripts](https://github.com/NCSUCORE/DoEOceanKiteProject/wiki/vehicleDesign)
+### [Test Scripts](https://github.com/NCSUCORE/DoEOceanKiteProject/wiki/TestScripts)
 This folder contains test scripts.
 
-### [Units](https://github.com/NCSUCORE/DoEOceanKiteProject/wiki/vehicleDesign)
+### [Units](https://github.com/NCSUCORE/DoEOceanKiteProject/wiki/Units)
 This folder contains units.
 
 ### [Vehicle Design](https://github.com/NCSUCORE/DoEOceanKiteProject/wiki/vehicleDesign)
