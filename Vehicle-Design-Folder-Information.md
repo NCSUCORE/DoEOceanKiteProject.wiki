@@ -1,6 +1,7 @@
 [Link to folder](https://github.com/NCSUCORE/DoEOceanKiteProject/tree/master/vehicleDesign)
 
-The AVL folder contains functions and test scripts associated with vehicle (lifting body) calculations.
+This folder contains the different methodologies used to of design the vehicle (lifting body).
+The AVL folder contains functions and test scripts associated with vehicle (lifting body) aerodynamic coefficient calculations.
 
 ***
 
