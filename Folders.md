@@ -1,4 +1,4 @@
-This page describes the organization of folders and what types of subfolders and files should be in the folders.  
+This page describes the organization of folders and what types of subfolders and files should be in the folders.  The structure the links in this section should mirror the structure of the software.
 _This page is currently under construction._
 
 ### [Compositions](https://github.com/NCSUCORE/DoEOceanKiteProject/wiki/Compositions)
