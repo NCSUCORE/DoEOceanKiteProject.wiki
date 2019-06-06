@@ -1,1 +1,0 @@
-[Link to vehicleDesign folder](https://github.com/NCSUCORE/DoEOceanKiteProject/tree/master/vehicleDesign)
