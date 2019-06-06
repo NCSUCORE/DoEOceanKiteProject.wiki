@@ -19,5 +19,5 @@ This folder contains test scripts.
 ### [Units](https://github.com/NCSUCORE/DoEOceanKiteProject/wiki/Units)
 This folder contains units.
 
-### [Vehicle Design](https://github.com/NCSUCORE/DoEOceanKiteProject/wiki/vehicleDesign)
+### [Vehicle Design](https://github.com/NCSUCORE/DoEOceanKiteProject/wiki/Vehicle-Design-Folder-Information)
 This folder contains aerodynamic coefficient calculations done using AVL.
