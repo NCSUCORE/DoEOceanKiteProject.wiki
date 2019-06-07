@@ -1,1 +1,7 @@
-Enter general description of compositions here.
+Compositions manage the arrangement and interconnection of units, but they do not perform any math or logic. Note that compositions often contain other compositions.
+
+The compositions folder contains the following folders:
+1. components
+2. controllers
+3. environments
+4. plants
