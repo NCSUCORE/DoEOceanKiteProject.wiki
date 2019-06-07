@@ -15,8 +15,9 @@ At the time of writing, this software was written using Matlab R2018b.
 This should create a folder containing the files from the repository and change your working directory to that folder.  For more details on cloning a GitHub repository via Matlab see [here.](https://www.mathworks.com/help/matlab/matlab_prog/retrieve-from-git-repository.html)
 
 # Opening the software
-1. Open the [Simulink Project](https://www.mathworks.com/products/simulink/projects.html) file OCTProject.prj by double clicking it in the current folder window.
-2. Once the project finishes opening, select Continue.
+Open the [Simulink Project](https://www.mathworks.com/products/simulink/projects.html) file OCTProject.prj by double clicking it in the current folder window.
+
+Often the [project path](https://www.mathworks.com/help/simulink/ug/specify-project-path.html) contains missing folders that the project cannot find.  If that occurs, the project loading screen shows an error.  However, the software will normally operate fine when that occurs so if the project loading screen does not close on its own, select Continue.
 
 # Explanation of basic model structure
 One goal of this project is to maintain one main model that is used by all users.  Hopefully, this will prevent project sprawl.  This main model is saved at the highest level of the directory structure.  It is called "OCTModel.slx".  This model contains three main elements, the controller, the plant, and the environment.
