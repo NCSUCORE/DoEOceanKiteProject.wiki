@@ -12,7 +12,7 @@ At the time of writing, this software was written using Matlab R2018b.
 7. Click retrieve
 8. When prompted if you would like to create the sandbox folder, select yes.
 
-This should create a folder containing the files from the repository and change your working directory to that folder.
+This should create a folder containing the files from the repository and change your working directory to that folder.  For more details on cloning a GitHub repository via Matlab see [here.](https://www.mathworks.com/help/matlab/matlab_prog/retrieve-from-git-repository.html)
 
 # Opening the software
 1. Open the [Simulink Project](https://www.mathworks.com/products/simulink/projects.html) file OCTProject.prj by double clicking it in the current folder window.
