@@ -3,8 +3,6 @@ _This page is currently under construction._
 At the time of writing, this software was written using Matlab R2018b.
 
 # Cloning this repository
-
-***
 1. Open MATLAB.
 2. Set your working directory to the location where you would like to create a folder containing the clone of this repository.
 3. Right click in the current folder window and select Source Control > Manage Files.
