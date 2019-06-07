@@ -1,3 +1,3 @@
-1. initializeVariants.m
-2. parseLogsout.m
-3. rotation_sequence.m
+1. [initializeVariants.m](https://github.com/NCSUCORE/DoEOceanKiteProject/blob/2e86f1db8eef0b1563b9ac9d27e87d7774afc302/functions/initializeVariants.m#L1)
+2. [parseLogsout.m](https://github.com/NCSUCORE/DoEOceanKiteProject/blob/2e86f1db8eef0b1563b9ac9d27e87d7774afc302/functions/parseLogsout.m#L1)
+3. [rotation_sequence.m](https://github.com/NCSUCORE/DoEOceanKiteProject/blob/2e86f1db8eef0b1563b9ac9d27e87d7774afc302/functions/rotation_sequence.m#L1)
