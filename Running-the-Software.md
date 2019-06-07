@@ -29,6 +29,8 @@ Before running a model, it is necessary to initialize two items for each variant
 2. the variants associated with the variant subsystem.
 Initialization of the variant subsystems is handled automatically by running OCTModel_init.m.  Initialization of the output busses is done on a case-by-case basis and must be done manually by the user.  It us up to the user to ensure that the correct output bus for their chosen variant is properly initialized and all signals in the bus object match the signals in Simulink.
 
+Additionally, it is necessary for the user to create any constants used by their variants in the base workspace.
+
 # Example step-by-step script for running the model
-After opening the Simulink project, the user can run [example_ts.m](https://github.com/NCSUCORE/DoEOceanKiteProject/blob/2e86f1db8eef0b1563b9ac9d27e87d7774afc302/testScripts/example_ts.m#L1) located in ./testScripts.
+After opening the Simulink project, the user can run [example_ts.m](https://github.com/NCSUCORE/DoEOceanKiteProject/blob/2e86f1db8eef0b1563b9ac9d27e87d7774afc302/testScripts/example_ts.m#L1) located in ./testScripts.  This script contains comments explaining the process in a step-by-step manner.
 
