@@ -25,3 +25,11 @@ One goal of this project is to maintain one main model that is used by all users
 
 Each of these blocks in the model is implemented through [variant subsystem](https://www.mathworks.com/help/simulink/slref/variant-subsystems.html).  This allows the user to quickly and easily switch between different versions of plants, controllers, and environments programmatically. It is up to the user make sure that each of these three elements make sense in relation to each other.  For example, the user should not choose a controller that articulates control surfaces if they have selected a plant that does not model those surfaces.
 
+Before running a model, it is necessary to initialize two items for each variant subsystem (plant, controller, and environment).  These are 
+1. the nonvirtual output [bus](https://www.mathworks.com/help/simulink/ug/getting-started-with-buses.html) of the block, and
+2. the variants associated with the variant subsystem.
+Initialization of the variant subsystems is handled automatically by running OCTModel_init.m.  Initialization of the output busses is done on a case-by-case basis and must be done manually by the user.  It us up to the user to ensure that the correct output bus for their chosen variant is properly initialized and all signals in the bus object match the signals in Simulink.
+
+# Example step-by-step script for running the model
+After opening the Simulink project, the user can run [example_ts.m](https://github.com/NCSUCORE/DoEOceanKiteProject/blob/2e86f1db8eef0b1563b9ac9d27e87d7774afc302/testScripts/example_ts.m#L1) located in ./testScripts.
+
