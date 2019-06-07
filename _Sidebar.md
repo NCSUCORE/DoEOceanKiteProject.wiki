@@ -1,3 +1,4 @@
+#  [Wiki Home](https://github.com/NCSUCORE/DoEOceanKiteProject/wiki)
 #  [Running the software](https://github.com/NCSUCORE/DoEOceanKiteProject/wiki/Running-the-Software)
 #  [Team covenants](https://github.com/NCSUCORE/DoEOceanKiteProject/wiki/Team-Covenants)
 #  [Style Guide](https://github.com/NCSUCORE/DoEOceanKiteProject/wiki/Style-Guide)
