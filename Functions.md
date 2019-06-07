@@ -1,1 +1,3 @@
-Enter general description of functions here.
+1. initializeVariants
+2. parseLogsout
+3. rotation_sequence
