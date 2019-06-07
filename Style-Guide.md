@@ -3,7 +3,7 @@ The purpose of this document is to describe the conventions for writing kite pro
 For guidelines on where files and folders should be located in the file tree please see the [Directory Structure](https://github.com/NCSUCORE/DoEOceanKiteProject/wiki/Directory-Structure) page.
 
 # Units and compositions
-Simulink files in this software are categorized as either units, or compositions.  Roughly speaking, a unit is the smallest block of Simulink code that actually performs any operation(s) on a signal.  Conversely, compositions, are files consisting of configurations of units.  Compositions manage the arrangement and interconnection of units, but they do not perform any math or logic.  Note that compositions often contain other compositions.
+Simulink files in this software are categorized as either [units](https://github.com/NCSUCORE/DoEOceanKiteProject/wiki/Units), or [compositions](https://github.com/NCSUCORE/DoEOceanKiteProject/wiki/Compositions).  Roughly speaking, a unit is the smallest block of Simulink code that actually performs any operation(s) on a signal.  Conversely, compositions, are files consisting of configurations of units.  Compositions manage the arrangement and interconnection of units, but they do not perform any math or logic.  Note that compositions often contain other compositions.
 
 Examples of blocks commonly found in compositions: selector, bus selector, mux, demux, bus creator, units, other compositions.  Examples of blocks commonly found in units, gain, multiplication, integrator, etc.
 
