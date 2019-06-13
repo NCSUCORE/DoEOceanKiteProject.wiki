@@ -16,5 +16,8 @@ The [Style Guide](https://github.com/NCSUCORE/DoEOceanKiteProject/wiki/Style-Gui
 ## [Folders](https://github.com/NCSUCORE/DoEOceanKiteProject/wiki/Folders)  
 The [Folders](https://github.com/NCSUCORE/DoEOceanKiteProject/wiki/Folders) page describes the general organization of the folders including what types of files and subfolders that are contained in the folder.
 
+## [Notes on git](https://github.com/NCSUCORE/DoEOceanKiteProject/wiki/Notes on git)
+The [Notes on git](https://github.com/NCSUCORE/DoEOceanKiteProject/wiki/Notes on git) page contains some information on things that one might want to do using github.
+
 ## [Wiki Page Template](https://github.com/NCSUCORE/DoEOceanKiteProject/wiki/Wiki-Page-Template)
 The [Team Covenants](https://github.com/NCSUCORE/DoEOceanKiteProject/wiki/Team-Covenants) page describes the general format that each wiki page should take. Use this format as a guide for adding pages.
