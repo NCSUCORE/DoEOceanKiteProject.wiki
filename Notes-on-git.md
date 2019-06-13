@@ -1,7 +1,6 @@
 <details>
-<summary> Going to an older version of github </summary>
+<summary> Saving an older version of the repository on your PC </summary>
 <br>
-How to go to an older version of github.
 
 1. Install TortoiseGit on your PC. (This probably isn't necessary, but it is the only way I have learned to do it so far).
 2. In the folder that contains the OCTProject.prj (Simulink project file), right click anywhere in the white space, hover your mouse pointer over 'TortoiseGit' and select 'Show log'.
