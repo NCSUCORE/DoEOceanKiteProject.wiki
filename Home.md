@@ -13,8 +13,8 @@ The [Team Covenants](https://github.com/NCSUCORE/DoEOceanKiteProject/wiki/Team-C
 ## [Style Guide](https://github.com/NCSUCORE/DoEOceanKiteProject/wiki/Style-Guide)
 The [Style Guide](https://github.com/NCSUCORE/DoEOceanKiteProject/wiki/Style-Guide) page describes the conventions for writing code that are being used by the team. 
 
-## [Folders](https://github.com/NCSUCORE/DoEOceanKiteProject/wiki/Folders)  
-The [Folders](https://github.com/NCSUCORE/DoEOceanKiteProject/wiki/Folders) page describes the general organization of the folders including what types of files and subfolders that are contained in the folder.
+## [Directory Structure](https://github.com/NCSUCORE/DoEOceanKiteProject/wiki/Directory-Structure)  
+The [Directory Structure](https://github.com/NCSUCORE/DoEOceanKiteProject/wiki/Directory-Structure) page describes the general organization of the folders including what types of files and subfolders that are contained in the folder.
 
 ## [Notes on git](https://github.com/NCSUCORE/DoEOceanKiteProject/wiki/Notes-on-git)
 The [Notes on git](https://github.com/NCSUCORE/DoEOceanKiteProject/wiki/Notes-on-git) page contains some information on things that one might want to do using github.
