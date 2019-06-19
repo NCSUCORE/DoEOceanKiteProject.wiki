@@ -20,4 +20,4 @@ The [Directory Structure](https://github.com/NCSUCORE/DoEOceanKiteProject/wiki/D
 The [Notes on git](https://github.com/NCSUCORE/DoEOceanKiteProject/wiki/Notes-on-git) page contains some information on things that one might want to do using github.
 
 ## [Wiki Page Template](https://github.com/NCSUCORE/DoEOceanKiteProject/wiki/Wiki-Page-Template)
-The [Team Covenants](https://github.com/NCSUCORE/DoEOceanKiteProject/wiki/Team-Covenants) page describes the general format that each wiki page should take. Use this format as a guide for adding pages.
+The [Wiki Page Template](https://github.com/NCSUCORE/DoEOceanKiteProject/wiki/Wiki-Page-Template) page describes the general format that each wiki page should take. Use this format as a guide for adding pages.
